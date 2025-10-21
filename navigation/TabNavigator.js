@@ -61,12 +61,12 @@ const styles = StyleSheet.create({
   },
   buttonText: {
     color: '#fff',
-    // fontWeight: 'bold',
+    
     fontSize:13
   },
   safeArea: {
     flex: 1,
-    paddingTop: 40,  // Sets 40px space from the top
+    paddingTop: 40,  
   },
   brandName: {
     fontSize: 24,
