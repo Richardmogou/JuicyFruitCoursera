@@ -27,7 +27,6 @@ export default function VegetablesScreen() {
           </TouchableOpacity>
             </View>
 
-
           </View>
         ))}
       </ScrollView>
