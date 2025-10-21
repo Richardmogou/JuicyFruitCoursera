@@ -66,7 +66,7 @@ const styles = StyleSheet.create({
   },
   safeArea: {
     flex: 1,
-    paddingTop: 40,  // Sets 40px space from the top
+    paddingTop: 40,  
   },
   brandName: {
     fontSize: 24,
